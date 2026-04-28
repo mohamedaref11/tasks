@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: sans-serif;
+        }
+
+        .outer {
+            background-color: #222; /* Temporary color to see it works */
+            background-image: url('image.png'); 
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .inner {
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            padding: 40px 60px;
+            text-align: center;
+            color: white;
+        }
+
+        .inner h1 {
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 8px;
+            font-size: 45px;
+        }
+
+        .inner p {
+            margin: 10px 0 0 0;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            font-size: 14px;
+        }
+
+        .nav1 {
+            position: absolute;
+            bottom: 30px;
+            left: 50%; /* Added this */
+            transform: translateX(-50%);
+            background-color: white;
+            padding: 12px 25px;
+            border-radius: 2px;
+            z-index: 10;
+        }
+
+        .nav1 a {
+            text-decoration: none;
+            color: #333;
+            margin: 0 15px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="outer">
+        <div class="inner">
+            <h1>mohamed aref</h1>
+            <p>Programmer</p>
+        </div>
+
+        <div class="nav1">
+            <a href="#">Home</a>
+            <a href="#">Portfolio</a>
+            <a href="#">Contact</a>
+        </div>
+    </div>
+
+</body>
+</html>
